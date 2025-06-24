@@ -85,12 +85,11 @@
 # 한계
 
 - api 호출 횟수 제한 (하루 1만건)
-    
-    > [GET 메서드는 서버의 리소스를 수정하지 않고 정보를 쿼리, 검색 또는 가져오는 데 설계되었습니다.](https://apidog.com/kr/blog/get-vs-post-request-the-difference-between-http-methods-2/)
-    > 
     - 상시 갱신은 불가능
     - 이로인한 트레이드-오프
 - 책임 분리 부족
+    > [GET 메서드는 서버의 리소스를 수정하지 않고 정보를 쿼리, 검색 또는 가져오는 데 설계되었습니다.](https://apidog.com/kr/blog/get-vs-post-request-the-difference-between-http-methods-2/)
+    > 
     - 단일 API에서 조회와 갱신/삽입을 동시에 진행함
 
 ## 한계 개선
