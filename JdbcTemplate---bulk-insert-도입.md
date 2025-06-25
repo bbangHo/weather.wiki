@@ -15,7 +15,7 @@
 > → 이때, ID 생성 시 **추가 커넥션**이 발생
 > 
 > → 커넥션 풀이 가득 찬 상태에서 또 하나의 커넥션을 대기 → **데드락 및 타임아웃 발생
-> [MySQL + JPA 데드락 이슈](https://www.notion.so/MySQL-JPA-20f2f55997ef80c69698c565b6bdd5ed?pvs=21)** 
+> [MySQL + JPA 데드락 이슈](https://github.com/bbangHo/weather/wiki/MySQL----JPA-%EB%8D%B0%EB%93%9C%EB%9D%BD-%EC%9D%B4%EC%8A%88)** 
 > 
 
 ## 데드락 해결 방안 - 기본 키 매핑 전경
